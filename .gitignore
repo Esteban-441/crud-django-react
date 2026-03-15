@@ -1,0 +1,13 @@
+# Entorno virtual
+venv/
+
+# Python / Django
+__pycache__/
+*.py[cod]
+*$py.class
+db.sqlite3
+.env
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
